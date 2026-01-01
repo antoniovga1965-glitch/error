@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>students dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="maincont" class="w-full p-1 mt-2  min-h-screen">
+
+    <!-- header -->
+<header class="sticky flex justify-between items-center shadow-2xl border-2 border-black rounded-lg p-0 m-0 bg-purple-700">
+    
+    <div
+     class="m-2 flex items-center">
+     <img class="w-[60px] rounded-full h-[60px]" 
+     src="original-02e0cce289aeeeeb0f77b63fc56d176e.webp" 
+     alt="ogoping">
+    </div>
+
+      <!-- inputsearch -->
+    <div class="relative w-[70%] items-center flex">
+
+        <input  
+        class=" border border-black pr-10 pl-2 py-2 rounded-full w-[100%] font-bold" 
+         type="search" 
+         placeholder="Search anything" 
+         id="seachinput">
+
+        <img  class="w-9 h-9 absolute top-1/2 -translate-y-1/2 right-2" 
+        src="search-svgrepo-com.svg" 
+        alt="seachicon">
+
+    </div>
+
+    <div id="menubtn" class="w-[30px] h-[20px] justify-between flex flex-col m-1">
+        <span class="block bg-black  h-[4px] w-[17px]"></span>
+        <span class="block bg-black  h-[4px] w-[17px]"></span>
+        <span class="block bg-black  h-[4px] w-[17px]"></span>
+    </div>
+</header>
+
+
+<aside id="sidebar" class="flex flex-col  w-[20%] h-[100vh] rounded-md top-0 left-0 fixed bg-purple-800 pb-4 px-4 translate-x-[-100%]">
+
+    <button class="mb-4 rounded-full text-md
+     mt-4 pt-1 text-black hover:bg-purple-700 bg-white  transition duration-300 font-serif">Student's Dashboard</button>
+
+    <button class="mb-4 rounded-full
+     bg-white mt-4 pt-1 hover:bg-purple-700   transition duration-300 font-serif">school performance</button>
+
+    <button class="mb-4 rounded-full 
+    bg-white mt-4 pt-1 hover:bg-purple-700  transition duration-300 font-serif">Finance</button>
+
+    <button class="mb-4 rounded-full 
+    bg-white mt-4 pt-1 hover:bg-purple-700 transition duration-300 font-serif">announcement</button>
+
+    <button class="mb-4 rounded-full 
+    bg-white mt-4 pt-1 hover:bg-purple-700 transition duration-300 font-serif">profile</button>
+
+    <button class="mb-4 rounded-full 
+    bg-white mt-4 pt-1 hover:bg-purple-700 transition duration-300 font-serif">Admin section</button>
+</aside>
+
+
+
+<section id="logincredentials">
+<form id="loginform" class="border border-black p-2 bg-gray-100 mt-5 shadow-2xl rounded-lg ">
+
+    <div class="flex flex-col items-center justify-center ">
+        <img class="w-[70px]" src="ch-mi-tnh-an-giang-vit-nam-logo-png_seeklogo-504478.png" alt="logo">
+    <h2 class="font-bold font-serif text-xl">Maeta university</h2>
+
+    
+
+    <div class="h-auto bg-red-400 w-auto mt-10 px-4 p-3 rounded-lg border border-black mb-2">
+    <label class="block font-bold text-xl" for="username">Username</label>
+    <input class="w-[100%] p-1 border border-black rounded-lg" type="text" id="usernameinput" placeholder="Enter your username">
+
+    <label class="block font-bold text-xl" for="password">Password</label>
+    <input class="w-[100%] p-1 border border-black rounded-lg" type="password" id="passwordinput" placeholder="Enter you password">
+
+    <button class="border border-black px-4 py-1 rounded-lg bg-purple-400 text-white mb-2 flex max-w-sm mx-auto mt-4">login</button>
+
+    <p class="p-1 mb-2 leading-relaxed text-center font-serif">Forgot login credentials <br></p>
+        <button  class="border border-black px-4 py-1 rounded-lg bg-purple-700 text-white mb-2 flex max-w-sm mx-auto mt-4">click to reset</button>
+    </div>
+     </div>
+    
+</form>
+</section>
+
+
+<section id="hero" class="h-auto p-2  mt-5">
+
+    <h1 class="text-center font-serif text-xl font-bold mt-4">Welcome to Maeta University Portal</h1>
+
+    <p class="shadow-2xl p-2 text-center font-serif font-semibold leading-relaxed text-white bg-purple-300 rounded-xl"
+    >“Maeta University Portal gives students easy access to their courses, results, schedules,
+     and important notifications — all in one secure, convenient place. Stay connected with your academic 
+     journey anytime, anywhere.</p>
+
+     <button class="px-3 py-1 rounded-lg hover:opacity-80 transition duration-300
+      bg-gradient-to-r from-pink-500 to-pink-900 text-white font-bold mt-3  mx-auto flex ">View more</button>
+
+
+
+      <h2 class="text-center font-serif text-xl font-bold mt-4" >Message from the Principal</h2>
+     <div class="bg-purple-100 flex flex-col p-1 my-8 rounded-lg">
+        <img class="w-[100px] h-[100px] rounded-full object-cover pt-2 mx-auto max-w-sm" src="download.jpeg" alt="princyimg"> 
+         <p class="text-center font-semibold text-black rounded-lg shadow-2xl  px-2 py-3">“Welcome to Maeta University! We are proud to provide 
+        students with a modern, secure portal that puts your
+         academic life at your fingertips. Let this platform 
+         be your guide to a successful and connected learning
+          journey.” <br>
+–         Prof. Jane Doe, Vice-Chancellor</p>
+     
+     </div>
+     
+</section>
+
+    <section class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 h-auto p-3 m-2 place-content-center">
+
+
+<div class="h-auto min-h-[200px] border border-black w-full max-w-sm mx-auto bg-purple-400 flex flex-col text-center rounded-lg">
+    <h1 class="text-center font-bold text-xl py-2 ">Maeta university vision</h1>
+    <img class="mx-auto rounded-full mb-1  " src="mission.jpeg" alt="maeravision">
+    <h1 class="font-bold text-center">To be a center of excellence in education, innovation, and student success.</h1>
+</div>
+<div  class="h-auto min-h-[200px] border border-black w-full max-w-sm mx-auto bg-purple-400 flex flex-col text-center rounded-lg">
+<h1 class="font-bold text-center font-serif font-semibold mb-1 p-1 text-xl">Maeta university moto</h1>
+<img class="mx-auto rounded-full mb-1" src="moto.png" alt="moto">
+
+<h1 class="font-bold text-center py-2">“Inspiring Minds, Shaping the Future.”</h1>
+</div>
+<div  class="h-auto min-h-[200px] border border-black w-full max-w-sm mx-auto bg-purple-400 flex flex-col text-center rounded-lg">
+
+<h1 class="font-bold text-center font-serif font-semibold mb-1 p-1 text-xl">Maeta university Core Values</h1>
+<img class="mx-auto rounded-full mb-1" src="corevalues.png" alt="values">
+<h1 class="font-bold text-center py-2">Integrity, Excellence, Innovation, Community.</h1>
+</div>
+
+</section>
+
+
+<footer class="bg-gray-200 h-auto px-2 py-3 min-h-[100px] w-full flex flex-col justify-center items-center">
+<h1  class="font-bold text-xl px-2 text-center">©2025Copyright of Maeta university.All rights reserved</h1>
+<p class=" font-serif text-center">contact:phone number-0727669032 <br>
+Email address:info@maetauniversity.ac.ke</p>
+</footer>
+
+</div>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+   <script src="script.js"></script> 
+</body>
+</html>
